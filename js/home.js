@@ -9,13 +9,13 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   if (error) {
     console.error('Session error:', error);
-    window.location.href = 'index.html';
+    window.location.href = '../html/index.html';
     return;
   }
 
   // 2. Protect route: redirect to login if no active session
   if (!session) {
-    window.location.href = 'index.html';
+    window.location.href = '../html/index.html';
     return;
   }
 
@@ -27,6 +27,6 @@ document.addEventListener('DOMContentLoaded', async () => {
   // 4. Handle Logout
   logoutBtn.addEventListener('click', async () => {
     await supabase.auth.signOut();
-    window.location.href = 'index.html';
+    window.location.href = '../html/index.html';
   });
 });

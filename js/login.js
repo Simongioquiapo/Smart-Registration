@@ -93,7 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
       loginEmail.classList.add('invalid');
       loginPassword.classList.add('invalid');
     } else {
-      window.location.href = 'home.html';
+      window.location.href = '../html/home.html';
     }
   });
 });
