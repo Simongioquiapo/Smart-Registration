@@ -7,6 +7,12 @@ document.addEventListener('DOMContentLoaded', async () => {
   // 1. Ask Supabase for the current user session
   const { data: { session }, error } = await supabase.auth.getSession();
 
+  if (error) {
+    console.error('Session error:', error);
+    window.location.href = 'index.html';
+    return;
+  }
+
   // 2. Protect route: redirect to login if no active session
   if (!session) {
     window.location.href = 'index.html';

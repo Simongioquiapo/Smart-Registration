@@ -121,6 +121,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     strengthLabel.textContent = labels[level];
     strengthLabel.setAttribute('data-level', level);
+    passwordStrength.setAttribute('data-level', level);
   }
 
   regPassword.addEventListener('input', () => {
